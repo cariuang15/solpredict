@@ -90,13 +90,12 @@ npm run resolve:run  # actually resolve expired markets
 ## Getting devnet SOL (current status)
 
 - **Builder wallet** `H2WaFXEuSRY6PEHJvqaNEbF2bzR4TXLf85kWbL8jYEgZ` holds
-  **1,000 mUSDC** (pm-AMM faucet) and **0 SOL**.
+  **1,000 mUSDC** (pm-AMM faucet) and **10 SOL** — Dani claimed it himself
+  at https://faucet.solana.com on 5 Dec 2026, 19:09 WIB (the faucet gave
+  10 SOL, not 1). Seeding + E2E are done (see below).
 - The pm-AMM faucet's SOL reserve is dry (`solSkipped: "reserve"`, checked
   5 Dec 2026) and the public devnet RPC airdrop is closed (HTTP 410, since
-  1 Dec 2026). **The one working source is the official faucet:
-  https://faucet.solana.com — paste the builder address, pick devnet, claim
-  0.5–1 SOL.** That unblocks seeding + the E2E run.
-- Everything else is already built and verified without SOL (see below).
+  1 Dec 2026).
 
 ## What is verified so far (5 Dec 2026)
 
@@ -106,9 +105,19 @@ npm run resolve:run  # actually resolve expired markets
   (pool value at 50% == seed deposit, exactly).
 - ✅ App builds clean (`tsc + vite build`, 5 Dec).
 - ✅ Scripts run read-only against devnet (balances, market reads).
-- ⏳ **Blocked on devnet SOL**: market seeding (`seed-markets.cjs`) and the
-  E2E run (`e2e.cjs`). Both are written, dry-run tested, and ready to run
-  the moment SOL arrives.
+- ✅ Market seeding (5 Dec 19:15 WIB): all 6 launch markets created on
+  devnet — Batch A SOL/BTC/ETH (expire 9 Dec 03:00 WIB) + Batch B SOL/BTC/ETH
+  (expire 16 Dec 06:59 WIB). Market IDs: A-SOL 170187559449199, A-BTC
+  239947186419016, A-ETH 256026057975398, B-SOL 215445476586480, B-BTC
+  266746312453724, B-ETH 156829402478343.
+- ✅ E2E full cycle PASSED (5 Dec 19:15 WIB, ~10.4 min): create → buy YES
+  (5 mUSDC) → buy NO (5 mUSDC) → sell YES → expiry → resolve YES → claim
+  winnings. Test market 115638074134139, view at
+  https://pm-amm-devnet.vercel.app/market/115638074134139. End balances
+  973.3 mUSDC (from 1,000; −26.7 expected — the test deliberately buys both
+  sides and NO expires worthless on a YES resolution). Note: E2E test
+  markets need `durationSecs` ≥ 600 (300s hits the pm-AMM's on-chain
+  minimum boundary, error 6012 `InvalidDuration`).
 
 ## Resolution rules
 

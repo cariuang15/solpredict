@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": 170187559449199,
+    "pda": "4C5hHCGEMaYAy1DLz28KKjZaHRj5AjooZXKYBLeLAWyv",
+    "name": "Will SOL close above $60 on 9 Dec?",
+    "asset": "SOL",
+    "strike": 60,
+    "endTs": 1796760000,
+    "seedUsdc": 100,
+    "batch": "A-dec9"
+  },
+  {
+    "id": 239947186419016,
+    "pda": "FRxUHCNDBzEJnucZ15ErNaYJ7SjnqanMNdGRvNB1xnn3",
+    "name": "Will BTC close above $45,000 on 9 Dec?",
+    "asset": "BTC",
+    "strike": 45000,
+    "endTs": 1796760000,
+    "seedUsdc": 50,
+    "batch": "A-dec9"
+  },
+  {
+    "id": 256026057975398,
+    "pda": "5ZnEkaKGhhM9B37ov9ssrWTszVad3Gsjau833HkhFSsL",
+    "name": "Will ETH close above $1,450 on 9 Dec?",
+    "asset": "ETH",
+    "strike": 1450,
+    "endTs": 1796760000,
+    "seedUsdc": 50,
+    "batch": "A-dec9"
+  },
+  {
+    "id": 215445476586480,
+    "pda": "2jfuZ1jKmbr2jv4wg7crnW6XSzEcZWQYKEdALGPMjFjA",
+    "name": "Will SOL close above $65 on 16 Dec?",
+    "asset": "SOL",
+    "strike": 65,
+    "endTs": 1797379140,
+    "seedUsdc": 100,
+    "batch": "B-dec16"
+  },
+  {
+    "id": 266746312453724,
+    "pda": "96JhDiq2yGCtwizopK6JVBTebM8GGh84nfuykq5nqaho",
+    "name": "Will BTC close above $48,000 on 16 Dec?",
+    "asset": "BTC",
+    "strike": 48000,
+    "endTs": 1797379140,
+    "seedUsdc": 50,
+    "batch": "B-dec16"
+  },
+  {
+    "id": 156829402478343,
+    "pda": "AsSTe2x9RYzGUUPAq3tJ8gZ8txMesYanYJRF6h2sNAJY",
+    "name": "Will ETH close above $1,600 on 16 Dec?",
+    "asset": "ETH",
+    "strike": 1600,
+    "endTs": 1797379140,
+    "seedUsdc": 50,
+    "batch": "B-dec16"
+  }
+]

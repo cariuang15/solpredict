@@ -1,6 +1,6 @@
 // SolPredict — end-to-end verification on devnet (the demo's proof).
 //
-// Full cycle on a throwaway 5-minute market with a throwaway wallet:
+// Full cycle on a throwaway 10-minute market with a throwaway wallet:
 //   create -> buy YES -> buy NO -> sell some YES -> wait for expiry
 //   -> resolve -> claim winnings -> print every signature + balances.
 //
@@ -46,10 +46,10 @@ async function main() {
   }
 
   const name = `E2E test ${new Date().toISOString().slice(0, 16)}`;
-  console.log(`\n1. create market "${name}" (300s, seed 25 mUSDC)`);
+  console.log(`\n1. create market "${name}" (600s, seed 25 mUSDC)`);
   const { marketId, marketPda, signature: sigCreate } = await client.send.createMarket({
     name,
-    durationSecs: 300,
+    durationSecs: 600,
     initialPriceBps: 5000,
     depositUsdc: 25,
   });
@@ -95,7 +95,7 @@ async function main() {
   const sigSell = await client.send.swap(market, "yesToUsdc", 2_000_000, 1);
   console.log(`   tx ${sigSell} -> YES balance ${await tokenBalance(connection, yesMint, kp.publicKey)}`);
 
-  console.log(`\n5. wait for expiry (~5 min from creation)...`);
+  console.log(`\n5. wait for expiry (~10 min from creation)...`);
   for (;;) {
     m = await client.fetchMarket(market);
     const left = m.endTs.toNumber() - Math.floor(Date.now() / 1000);
