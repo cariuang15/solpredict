@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-12-05T11:19:02.095Z",
+  "model": "seed: lEff(0) = deposit/phi(0) ~= 2.507*deposit at 50%; lEff(t) = lEff(0)*sqrt((T-t)/T); fee 2% on USDC leg",
+  "priceImpact": [
+    {
+      "deposit": 25,
+      "tradeUsdc": 5,
+      "yesOut": 9.2556,
+      "priceAfter": 0.5587
+    },
+    {
+      "deposit": 25,
+      "tradeUsdc": 10,
+      "yesOut": 17.6335,
+      "priceAfter": 0.6108
+    },
+    {
+      "deposit": 25,
+      "tradeUsdc": 25,
+      "yesOut": 39.4207,
+      "priceAfter": 0.7353
+    },
+    {
+      "deposit": 50,
+      "tradeUsdc": 5,
+      "yesOut": 9.5121,
+      "priceAfter": 0.5302
+    },
+    {
+      "deposit": 50,
+      "tradeUsdc": 10,
+      "yesOut": 18.5112,
+      "priceAfter": 0.5587
+    },
+    {
+      "deposit": 50,
+      "tradeUsdc": 25,
+      "yesOut": 43.1352,
+      "priceAfter": 0.6346
+    },
+    {
+      "deposit": 50,
+      "tradeUsdc": 50,
+      "yesOut": 78.8415,
+      "priceAfter": 0.7353
+    },
+    {
+      "deposit": 100,
+      "tradeUsdc": 5,
+      "yesOut": 9.6518,
+      "priceAfter": 0.5154
+    },
+    {
+      "deposit": 100,
+      "tradeUsdc": 10,
+      "yesOut": 19.0243,
+      "priceAfter": 0.5302
+    },
+    {
+      "deposit": 100,
+      "tradeUsdc": 25,
+      "yesOut": 45.6871,
+      "priceAfter": 0.5723
+    },
+    {
+      "deposit": 100,
+      "tradeUsdc": 50,
+      "yesOut": 86.2703,
+      "priceAfter": 0.6346
+    },
+    {
+      "deposit": 250,
+      "tradeUsdc": 5,
+      "yesOut": 9.7396,
+      "priceAfter": 0.5062
+    },
+    {
+      "deposit": 250,
+      "tradeUsdc": 10,
+      "yesOut": 19.3614,
+      "priceAfter": 0.5123
+    },
+    {
+      "deposit": 250,
+      "tradeUsdc": 25,
+      "yesOut": 47.5606,
+      "priceAfter": 0.5302
+    },
+    {
+      "deposit": 250,
+      "tradeUsdc": 50,
+      "yesOut": 92.5562,
+      "priceAfter": 0.5587
+    }
+  ],
+  "costToMovePrice_seed50": {
+    "55%": 8.44,
+    "60%": 17.83,
+    "65%": 28.38,
+    "70%": 40.39,
+    "80%": 70.89
+  },
+  "liquidityDecay_seed50_3_5d": {
+    "0% elapsed": 125.3,
+    "25% elapsed": 108.5,
+    "50% elapsed": 88.6,
+    "75% elapsed": 62.7,
+    "90% elapsed": 39.6,
+    "99% elapsed": 12.5
+  },
+  "recommendation": {
+    "flagshipSol": 100,
+    "btcEth": 50,
+    "note": "100 mUSDC seed on SOL keeps a 25 mUSDC YES buy under ~10pts of price impact; 50 mUSDC is enough for BTC/ETH at expected early volumes. Re-verify against the first live market's on-chain reserves."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "solpredict",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SolPredict — crypto price prediction markets on Solana, powered by the pm-AMM. Hackathon entry for Solana Perps and Prediction Markets (Dec 2026).",
+  "scripts": {
+    "analyze": "node scripts/analyze-amm.cjs",
+    "status": "node scripts/status.cjs",
+    "seed": "node scripts/seed-markets.cjs",
+    "seed:dry": "node scripts/seed-markets.cjs --dry-run",
+    "e2e": "node scripts/e2e.cjs",
+    "resolve": "node scripts/resolve-markets.cjs",
+    "resolve:run": "node scripts/resolve-markets.cjs --execute",
+    "app:dev": "npm --prefix app run dev",
+    "app:build": "npm --prefix app run build"
+  },
+  "dependencies": {
+    "@anchor-lang/core": "^1.0.0",
+    "@pm-amm/sdk": "^0.2.0",
+    "@solana/spl-token": "^0.4.0",
+    "@solana/web3.js": "^1.98.0"
+  }
+}

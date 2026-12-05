@@ -1,0 +1,8 @@
+node_modules/
+dist/
+quickstart/node_modules/
+quickstart/devnet-wallet*.json
+app/node_modules/
+app/dist/
+*.log
+.DS_Store
